@@ -7,9 +7,10 @@ A Casa Aliança oferece cursos no formato de oficinas. A oficina de informática
 ## Períodos e alunos
 
 1. Um período de curso costuma durar três meses e pode ser prorrogado.
-2. No início de cada período, os alunos são cadastrados com nome e idade.
-3. Cada aluno pertence a um professor durante o período.
-4. Os alunos têm entre 9 e 17 anos e dependem de responsáveis. Cadastro de dados de responsáveis ainda não foi definido.
+2. O sistema deve permitir cadastrar e gerenciar professores, alunos e turmas.
+3. No início de cada período, os alunos são cadastrados com nome e idade.
+4. Cada turma pertence a um professor e a um período; cada aluno fica vinculado a uma turma durante o período.
+5. Os alunos têm entre 9 e 17 anos e dependem de responsáveis. Cadastro de dados de responsáveis ainda não foi definido.
 
 ## Aulas e frequência
 
@@ -22,8 +23,9 @@ A Casa Aliança oferece cursos no formato de oficinas. A oficina de informática
 
 ## Perfis e acesso
 
-1. O administrador gerencia o sistema, incluindo professores, alunos, períodos, frequências e relatórios.
-2. O professor acessa seu próprio grupo de alunos e as frequências correspondentes.
+1. O administrador pode cadastrar e gerenciar turmas, professores, alunos, períodos, frequências e relatórios.
+2. O professor pode cadastrar turmas e alunos sob sua responsabilidade e acessar suas frequências.
+3. Somente o administrador pode cadastrar contas de professores pelo sistema. A conta inicial de administrador será criada manualmente no Supabase.
 
 ## Relatórios
 
